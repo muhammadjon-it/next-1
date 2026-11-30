@@ -30,6 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="flex items-center gap-4 text-sm uppercase">
             <Link href={"/"} className="">Home</Link>
             <Link href={"/about"}>About</Link>
+            <Link href={"/products"}>Products</Link>
           </div>
           
         </nav>
