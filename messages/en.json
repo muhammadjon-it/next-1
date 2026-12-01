@@ -1,0 +1,150 @@
+{
+  "HomePage": {
+    "hero": {
+      "eyebrow": "THE ART OF THE DRIVE / EST. 2014",
+      "title1": "BEYOND THE",
+      "title2": "ORDINARY.",
+      "description": "A considered collection of exceptional automobiles. Curated for those who appreciate the drive.",
+      "explore": "EXPLORE COLLECTION",
+      "story": "OUR STORY",
+      "discover": "DISCOVER A DIFFERENT CLASS OF AUTOMOTIVE"
+    },
+    "collection": {
+      "eyebrow": "CURATED FOR YOU",
+      "title": "THE COLLECTION",
+      "description": "Explore a hand-selected range of performance, luxury and design-led automobiles.",
+      "available": "AVAILABLE NOW",
+      "starting": "STARTING FROM",
+      "details": "VIEW DETAILS"
+    },
+    "difference": {
+      "eyebrow": "THE VELOCITY DIFFERENCE",
+      "title1": "MORE THAN",
+      "title2": "A MOTOR CAR.",
+      "description": "We believe the right automobile is more than a way to travel. It is a reflection of character, craftsmanship and the moments that move you.",
+      "button": "DISCOVER OUR STORY"
+    },
+    "promise": {
+      "eyebrow": "THE PROMISE",
+      "title": "A MORE PERSONAL WAY TO DRIVE."
+    },
+    "benefits": {
+      "selection": {
+        "name": "Exceptional Selection",
+        "description": "A carefully curated collection chosen for design, performance and provenance."
+      },
+      "expertise": {
+        "name": "Trusted Expertise",
+        "description": "Personal guidance from first conversation to the moment you take the wheel."
+      },
+      "ownership": {
+        "name": "Seamless Ownership",
+        "description": "A considered experience with clarity, care and attention to every detail."
+      }
+    },
+    "cta": {
+      "eyebrow": "YOUR NEXT CHAPTER STARTS HERE",
+      "title": "FIND YOUR DRIVE.",
+      "button": "VIEW THE COLLECTION"
+    }
+  },
+  "Layout": {
+    "nav": {
+      "home": "Home",
+      "cars": "Cars",
+      "about": "About",
+      "enquire": "ENQUIRE"
+    },
+    "footer": {
+      "description": "A considered collection of exceptional automobiles. Curated for those who appreciate the drive.",
+      "explore": "EXPLORE",
+      "contact": "GET IN TOUCH",
+      "enquiries": "Private enquiries",
+      "collection": "Our collection:",
+      "about": "About Velocity:",
+      "rights": "ALL RIGHTS RESERVED.",
+      "privacy": "PRIVACY",
+      "terms": "TERMS"
+    }
+  },
+  "CarsPage": {
+    "hero": {
+      "eyebrow": "THE VELOCITY EDIT",
+      "title": "OUR COLLECTION.",
+      "description": "Distinctive automobiles. Considered in every detail."
+    },
+    "collection": {
+      "eyebrow": "CURATED FOR YOU",
+      "title": "THE COLLECTION",
+      "available": "AVAILABLE NOW",
+      "starting": "STARTING FROM",
+      "details": "VIEW DETAILS"
+    },
+    "filters": {
+      "all": "ALL VEHICLES",
+      "sports": "SPORTS",
+      "suv": "SUV",
+      "sedan": "SEDAN",
+      "electric": "ELECTRIC"
+    },
+    "cta": {
+      "eyebrow": "A PERSONAL APPROACH",
+      "title": "Looking for something exceptional?",
+      "button": "VIEW THE COLLECTION"
+    }
+  },
+  "AboutPage": {
+    "hero": {
+      "eyebrow": "A DIFFERENT KIND OF AUTOMOTIVE HOUSE",
+      "title1": "DEFINED BY",
+      "title2": "THE DRIVE.",
+      "description": "We bring exceptional automobiles and exceptional people together."
+    },
+    "story": {
+      "eyebrow": "OUR STORY",
+      "title1": "BUILT AROUND",
+      "title2": "WHAT MOVES YOU.",
+      "description": "Velocity began with a simple belief: finding the right car should feel as special as driving it. Today, we bring together a carefully selected range of remarkable vehicles with a personal, thoughtful experience.",
+      "note": "Every detail matters. Every journey is personal."
+    },
+    "mission": {
+      "eyebrow": "01 / OUR MISSION",
+      "title1": "MAKE EVERY",
+      "title2": "MILE MATTER.",
+      "description": "To make the journey of discovering and owning an exceptional automobile feel effortless, informed and inspiring."
+    },
+    "vision": {
+      "eyebrow": "02 / OUR VISION",
+      "title1": "RAISE THE",
+      "title2": "STANDARD.",
+      "description": "To be the most trusted name in curated automotive experiences, known for integrity, taste and lasting relationships."
+    },
+    "values": {
+      "eyebrow": "WHAT GUIDES US",
+      "title": "THE VALUES BEHIND VELOCITY.",
+      "integrity": {
+        "name": "Integrity",
+        "description": "A carefully curated collection chosen for design, performance and provenance."
+      },
+      "craftsmanship": {
+        "name": "Craftsmanship",
+        "description": "Personal guidance from first conversation to the moment you take the wheel."
+      },
+      "people": {
+        "name": "People First",
+        "description": "A considered experience with clarity, care and attention to every detail."
+      }
+    },
+    "stats": {
+      "experience": "YEARS OF EXPERIENCE",
+      "clients": "HAPPY CLIENTS",
+      "vehicles": "VEHICLES CURATED",
+      "brands": "PREMIUM BRANDS"
+    },
+    "cta": {
+      "eyebrow": "START A CONVERSATION",
+      "title": "Your next great drive begins here.",
+      "button": "GET IN TOUCH"
+    }
+  }
+}
