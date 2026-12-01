@@ -1,5 +1,6 @@
 
 import { getTranslations } from "next-intl/server";
+import Image from "next/image";
 
 const Home = async () => {
 
@@ -8,19 +9,19 @@ const Home = async () => {
   const cardCars = [
     {
       id: 1,
-      img: '/images/image_1.png',
+      img: '/images/image_1.webp',
       paragraf: 'PORSCHE  /  SPORTS',
       titleL: '911 Carrera',
       price: "$145,000"
     }, {
       id: 2,
-      img: '/images/image_2.png',
+      img: '/images/image_2.webp',
       paragraf: 'MERCEDES-BENZ  /  COUPE',
       titleL: 'AMG GT',
       price: "$180,000"
     }, {
       id: 3,
-      img: '/images/image_3.png',
+      img: '/images/image_3.webp',
       paragraf: 'BMW  /  PERFORMANCE',
       titleL: 'M4 Competition',
       price: "$95,000"
@@ -48,8 +49,18 @@ const Home = async () => {
 
   return (
     <>
-      <section className="h-[600px] w-full bg-[url('/images/image.png')] bg-cover bg-center bg-no-repeat flex text-white px-20 ">
-        <div className='w-110 text-start pt-36'>
+      <section className="relative h-[600px] w-full bg-[#08090A] flex text-white px-20">
+
+        <Image
+          src="/images/image.webp"
+          alt="Velocity automotive"
+          fill
+          preload
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+
+        <div className='relative z-10 w-110 text-start pt-36'>
           <div className='space-y-5 '>
             <p className='text-[12px] text-[#C7A879]'>{t("hero.eyebrow")}</p>
             <h1 className='text-6xl font-["Times_New_Roman"] tracking-[5px]'>{t("hero.title1")}</h1>
@@ -96,7 +107,17 @@ const Home = async () => {
             cardCars.map((el) => {
               return (
                 <div key={el.id} className='rounded-lg overflow-hidden border-2 border-[#2A2D2F] pb-3 bg-[#111315]'>
-                  <img src={el.img} alt="" className='w-85' />
+
+                  <Image
+                    src={el.img}
+                    alt={el.titleL}
+                    width={680}
+                    height={440}
+                    sizes="340px"
+                    loading="lazy"
+                    className="w-85 h-auto"
+                  />
+
                   <div className='px-5'>
                     <p className='text-[#C7A879] text-[12px] py-3 font-[500]'>
                       {el.paragraf}{" "}
@@ -125,7 +146,15 @@ const Home = async () => {
 
       <section className='text-white px-25 p-20 bg-[#111315] flex justify-between items-center'>
         <div>
-          <img src={'/images/image_4.png'} alt="" className='w-140' />
+          <Image
+            src="/images/image_4.webp"
+            alt="Velocity experience"
+            width={1120}
+            height={720}
+            sizes="560px"
+            loading="lazy"
+            className="w-140 h-auto"
+          />
         </div>
         <div className='w-100 space-y-4'>
           <p className='text-[#C7A879] text-[14px]'>{t("difference.eyebrow")}</p>

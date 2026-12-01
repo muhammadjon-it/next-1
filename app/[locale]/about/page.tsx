@@ -1,5 +1,7 @@
 
 import { getTranslations } from "next-intl/server";
+import Image from "next/image";
+import storyImage from "@/public/images/image_4.webp";
 
 const About = async () => {
 
@@ -26,9 +28,18 @@ const About = async () => {
 
   return (
     <>
-      <section className="h-[600px] w-full bg-[url('/images/Generated.png')] bg-cover bg-center bg-no-repeat text-white px-20 ">
+      <section className="relative h-[600px] w-full bg-[#08090A] text-white px-20">
 
-        <div className='pt-28 space-y-6'>
+        <Image
+          src="/images/Generated.webp"
+          alt="Velocity automotive"
+          fill
+          preload
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+
+        <div className='relative z-10 pt-28 space-y-6'>
           <p className='text-[12px] text-[#C7A879]'>{t("hero.eyebrow")}</p>
           <h1 className='text-6xl font-["Times_New_Roman"] tracking-[5px] pt-2'>{t("hero.title1")}</h1>
           <h1 className='text-6xl font-["Times_New_Roman"] tracking-[5px] pt-2'>{t("hero.title2")}</h1>
@@ -45,19 +56,28 @@ const About = async () => {
             <p className='text-[12px] text-[gray]'>{t("story.description")}</p>
             <p className='text-[#C7A879] text-[14px]'>{t("story.note")}</p>
           </div>
+
           <div>
-            <img src={'/images/image_4.png'} alt="" className='w-120' />
+            <Image
+              src={storyImage}
+              alt="Velocity story"
+              sizes="480px"
+              loading="lazy"
+              className="w-120 h-auto"
+            />
           </div>
+
         </div>
       </section>
 
-      <section className="p-20 bg-[#08090A] text-white  flex gap-5">
+      <section className="p-20 bg-[#08090A] text-white flex gap-5">
         <div className="p-5 rounded-lg bg-[#191C1F] w-140">
           <p className="text-[#C7A879] text-sm">{t("mission.eyebrow")}</p>
           <h1 className='text-2xl font-["Times_New_Roman"] pt-3 tracking-[4px]'>{t("mission.title1")}</h1>
           <h1 className='text-2xl font-["Times_New_Roman"] tracking-[4px]'>{t("mission.title2")}</h1>
           <p className="text-[14px] text-[gray] pt-3">{t("mission.description")}</p>
         </div>
+
         <div className="p-5 rounded-lg bg-[#191C1F] w-140">
           <p className="text-[#C7A879] text-sm">{t("vision.eyebrow")}</p>
           <h1 className='text-2xl font-["Times_New_Roman"] pt-3 tracking-[4px]'>{t("vision.title1")}</h1>
@@ -69,6 +89,7 @@ const About = async () => {
       <section className='p-20 bg-[#08090A] text-white'>
         <p className='text-[#C7A879]'>{t("values.eyebrow")}</p> <br />
         <h1 className='text-4xl font-["Times_New_Roman"]'>{t("values.title")}</h1>
+
         <div className='flex justify-between py-8 gap-5'>
           {
             card.map((el) => {
@@ -91,18 +112,21 @@ const About = async () => {
           </span>
           {t("stats.experience")}
         </p>
+
         <p className="flex flex-col">
           <span className='text-4xl font-["Times_New_Roman"] py-2 text-[#C7A879]'>
             500+
           </span>
           {t("stats.clients")}
         </p>
+
         <p className="flex flex-col">
           <span className='text-4xl font-["Times_New_Roman"] py-2 text-[#C7A879]'>
             150+
           </span>
           {t("stats.vehicles")}
         </p>
+
         <p className="flex flex-col">
           <span className='text-4xl font-["Times_New_Roman"] py-2 text-[#C7A879]'>
             18
@@ -111,12 +135,12 @@ const About = async () => {
         </p>
       </section>
 
-      <section className='flex justify-between px-20 py-15 text-white items-center bg-[#171513] border-y-2  border-[#2A2D2F]'>
+      <section className='flex justify-between px-20 py-15 text-white items-center bg-[#171513] border-y-2 border-[#2A2D2F]'>
         <div>
           <p className='text-[#C7A879] text-sm'>{t("cta.eyebrow")}</p> <br />
           <h1 className='text-4xl font-["Times_New_Roman"] tracking-[5px]'>{t("cta.title")}</h1>
-
         </div>
+
         <button className='bg-[#C7A879] text-[12px] text-black px-3 py-4 rounded-md'>{t("cta.button")}</button>
       </section>
     </>
