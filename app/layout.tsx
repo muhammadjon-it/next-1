@@ -24,19 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <nav className="flex items-center justify-between px-20 py-5 bg-[gray] border-b-2 text-white">
-         
-          <div className="flex items-center gap-4 text-sm uppercase">
-            <Link href={"/"} className="">Home</Link>
-            <Link href={"/about"}>About</Link>
-            <Link href={"/products"}>Products</Link>
-          </div>
-          
-        </nav>
-        {children}
-      
-      </body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
