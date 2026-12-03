@@ -1,0 +1,68 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "letsTalk": "Let's Talk"
+  },
+  "Home": {
+    "greeting": "Hi, I'm",
+    "name": "Pirov Muhammadjon",
+    "role": "Frontend Developer",
+    "description": "I build modern, responsive and user-friendly web applications.",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me",
+    "skills": "Skills & Technologies",
+    "featuredProjects": "Featured Projects"
+  },
+  "About": {
+    "title": "About Me",
+    "subtitle": "Get to Know Me",
+    "description": "I am passionate about frontend development and building modern, responsive, and user-friendly web applications.",
+    "whoIAm": "Who I Am",
+    "intro": "I'm Pirov Muhammadjon, a Frontend Developer",
+    "paragraphOne": "I am a frontend developer passionate about building modern, functional, and user-friendly web applications. I enjoy turning ideas and designs into high-quality digital products.",
+    "paragraphTwo": "I continuously improve my skills, explore new technologies, and apply my knowledge to practical projects. My main focus is React, Next.js, and TypeScript.",
+    "fullName": "Full Name",
+    "profession": "Profession",
+    "education": "Education",
+    "mainTechnology": "Main Technologies",
+    "exploreProjects": "Explore My Projects",
+    "learningJourney": "My Learning Journey",
+    "educationDescription": "I study frontend development at Softclub.tj, learning modern web technologies and building practical projects.",
+    "skills": "My Skills",
+    "mySkills": "My Skills",
+    "technologiesTitle": "Technologies I Work With",
+    "technologiesDescription": "I use modern tools and technologies to build fast, user-friendly, and scalable web applications.",
+    "whatsNext": "What's Next?",
+    "buildTogether": "Let's Build Something Together",
+    "contactMe": "Contact Me"
+  },
+  "Projects": {
+    "title": "My Projects",
+    "description": "A selection of projects I've worked on.",
+    "viewProject": "View Project"
+  },
+  "Contact": {
+    "title": "Contact Me",
+    "description": "Have a project, idea, or question? Feel free to contact me.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "Layout": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "contact": "Contact",
+      "letsTalk": "Let's Talk"
+    },
+    "footer": {
+      "rights": "All rights reserved."
+    }
+  }
+}
